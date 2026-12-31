@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Phase test, evite a google de l'indexer. On retire ca de TOUTES les pages apres etre surs -->
+  <meta name="robots" content="noindex">
+
+  <title>Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- header fait dans header.html (commun a toutes les pages) -->
+  <div id="header"></div>
+
+  <!-- Images carousel: photos a mettre dans resources/carousel/ -->
+  <section id="carousel" class="carousel" hidden>
+    <div class="carousel-images" id="carousel-images"></div>
+    <button type="button" class="carousel-arrow carousel-arrow--prev" id="carousel-prev">‹</button>
+    <button type="button" class="carousel-arrow carousel-arrow--next" id="carousel-next">›</button>
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </section>
+
+
+  <main>
+    <!-- page d'accueil -->
+    <div class="home-panel">
+
+        <!-- Texte d'intro  -->
+        <section class="home-row">
+          <div class="home-row-text">
+            <h1>Bienvenue chez SiERA !</h1>
+            <p>
+              <strong>SiERA</strong> est l'association de <strong>robotique, de programmation et de création de drones autonomes</strong> de l'<strong>ESTACA</strong>. <br>
+            Née en 2003 de la fusion de 2 associations, Silicon et ERA (ESTACA's Robotic Association), 
+            elle propose chaque année aux étudiants d'apprendre de nouvelles compétences 
+            et de développer leurs connaissances en <strong>systèmes embarqués et mécatronique</strong> à travers des projets divers, 
+            des challenges ou des workshops tout au long de l’année. 
+            </p>
+          </div>
+      </section>
+
+      <!-- <section class="home-row">
+        <h2>Nouveautés</h2>
+      </section> -->
+
+      <!-- Projets -->
+      <section class="home-row">
+        <div class="home-row-text">
+          <h2>Nos projets</h2>
+          <img class="home-row-img" src="resources/projets.jpg" alt="">
+          <p>Découvrez nos projets.</p>
+          <a class="button-yellow" href="projects.html">En savoir plus &gt;</a>
+        </div>
+      </section>
+
+      <!-- Tutos -->
+      <section class="home-row">
+        <div class="home-row-text">
+          <h2>Tutoriels</h2>
+          <img class="home-row-img" src="resources/tutoriels.jpg" alt="">
+          <p>Des tutoriels à découvrir sur différents sujets, pour apprendre et progresser.</p>
+          <a class="button-yellow" href="tutorials.html">En savoir plus &gt;</a>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="home-row">
+        <div class="home-row-text">
+          <h2>Contact</h2>
+          <p>Vous souhaitez obtenir des informations, vous avez une question ? <br> Contactez nous !</p>
+          <a class="button-yellow" href="contact.html">En savoir plus &gt;</a>
+        </div>
+      </section>
+
+      <!-- ESTACA -->
+      <section class="home-row">
+          <div class="home-row-text">
+            <img class="home-row-img" src="resources/estaca.jpg" alt="">
+            <p>
+            L'ESTACA (École Supérieure des Techniques Aéronautiques et de Construction Automobile) 
+            est une école qui forme des ingénieurs répondant aux besoins des nouvelles mobilités,
+            dans tous les domaines relatifs aux transports: <br>aéronautique, automobile, naval, spatial et ferroviaire.<br><br>
+            La formation répond aux nouveaux défis pour les transports de demain:<br> 
+            respect de l’environnement, maîtrise énergétique, automatisation...
+            </p>
+            <a class="button-yellow" href="https://www.estaca.fr/">En savoir plus &gt;</a>
+          </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- parei lque le header, mais pour le footer -->
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

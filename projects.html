@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <meta name="robots" content="noindex">
+
+  <title>Nos projets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- header fait dans header.html (commun a toutes les pages) -->
+  <div id="header"></div>
+
+  <main class="large" data-collection="projects">
+
+    <!-- liste des projets -->
+    <section id="list-view">
+      <h1>Nos projets</h1>
+      <p id="list-message" class="message">Chargement de la liste…</p>
+
+      <h2 id="en-cours" class="list-heading">Projets en cours</h2>
+      <ul id="item-list" class="item-list"></ul>
+
+      <h2 id="passes" class="list-heading">Projets passés</h2>
+      <ul id="item-list-past" class="item-list"></ul>
+    </section>
+
+    <!-- PDF viewer (montre quand click sur projet) -->
+    <section id="viewer-view" class="viewer" hidden>
+      <div class="viewer-bar">
+        <a class="button-yellow" href="#">&lt; Retour aux projets</a>
+        <a id="download-link" class="button-yellow" href="#" download>Télécharger le PDF ⭳</a>
+      </div>
+      <h2 id="document-title" hidden></h2>
+
+      <!-- Carousel (shown only if the folder has images) -->
+      <section id="doc-carousel" class="doc-carousel" hidden>
+        <div class="carousel-images" id="doc-carousel-images"></div>
+        <button type="button" class="carousel-arrow carousel-arrow--prev" id="doc-carousel-prev" aria-label="Image précédente">‹</button>
+        <button type="button" class="carousel-arrow carousel-arrow--next" id="doc-carousel-next" aria-label="Image suivante">›</button>
+        <div class="carousel-dots" id="doc-carousel-dots"></div>
+      </section>
+
+      <section id="attachments" class="attachments" hidden>
+        <h3>Annexes</h3>
+        <p>Documents utiles</p>
+        <ul id="attachment-list" class="attachment-list"></ul>
+      </section>
+
+      <div class="viewer-frame">
+        <div id="document-content"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
