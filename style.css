@@ -548,6 +548,10 @@ mark {
     padding: 0.85rem 0.1rem;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
   }
+
+  .nav-item > a { display: block; }
+  .nav-item::after { display: none; }
+
   /* Pas de hover si telephone, donc "Nos projets" et "Tutos" ouvrent la page direct */
   .submenu { display: none !important; }
 
